@@ -1,0 +1,16 @@
+{
+  "name": "freestyle-live",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Coupe du monde FIS de ski freestyle et snowboard (slopestyle, halfpipe, big air) en direct",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "seed": "node scripts/build-seed.mjs",
+    "test": "node test/parser.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

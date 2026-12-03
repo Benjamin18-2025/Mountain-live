@@ -1,0 +1,1168 @@
+{
+ "version": 1,
+ "season": "2027",
+ "source": "seed",
+ "updatedAt": "2026-12-03T14:00:00.000Z",
+ "checkedAt": "2026-12-03T14:00:00.000Z",
+ "sports": {
+  "FS": {
+   "events": [
+    {
+     "id": "62853",
+     "sector": "FS",
+     "place": "Innsbruck",
+     "nation": "AUT",
+     "start": "2026-11-26",
+     "end": "2026-11-27",
+     "discs": [
+      "BA"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [
+      "19701",
+      "19548"
+     ],
+     "checked": null
+    },
+    {
+     "id": "62854",
+     "sector": "FS",
+     "place": "Beijing",
+     "nation": "CHN",
+     "start": "2026-12-03",
+     "end": "2026-12-05",
+     "discs": [
+      "BA"
+     ],
+     "live": true,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62855",
+     "sector": "FS",
+     "place": "Secret Garden",
+     "nation": "CHN",
+     "start": "2026-12-10",
+     "end": "2026-12-12",
+     "discs": [
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62856",
+     "sector": "FS",
+     "place": "Breckenridge",
+     "nation": "USA",
+     "start": "2026-12-10",
+     "end": "2026-12-12",
+     "discs": [
+      "SS"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62857",
+     "sector": "FS",
+     "place": "Copper",
+     "nation": "USA",
+     "start": "2026-12-18",
+     "end": "2026-12-20",
+     "discs": [
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62858",
+     "sector": "FS",
+     "place": "Kreischberg",
+     "nation": "AUT",
+     "start": "2027-01-07",
+     "end": "2027-01-08",
+     "discs": [
+      "BA"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62859",
+     "sector": "FS",
+     "place": "Laax",
+     "nation": "SUI",
+     "start": "2027-01-13",
+     "end": "2027-01-16",
+     "discs": [
+      "SS"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62860",
+     "sector": "FS",
+     "place": "Tignes",
+     "nation": "FRA",
+     "start": "2027-01-20",
+     "end": "2027-01-22",
+     "discs": [
+      "BA"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62861",
+     "sector": "FS",
+     "place": "Calgary",
+     "nation": "CAN",
+     "start": "2027-02-16",
+     "end": "2027-02-18",
+     "discs": [
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62862",
+     "sector": "FS",
+     "place": "Aspen",
+     "nation": "USA",
+     "start": "2027-02-25",
+     "end": "2027-02-28",
+     "discs": [
+      "HP",
+      "SS"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62863",
+     "sector": "FS",
+     "place": "Silvaplana",
+     "nation": "SUI",
+     "start": "2027-04-01",
+     "end": "2027-04-04",
+     "discs": [
+      "SS",
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    }
+   ]
+  },
+  "SB": {
+   "events": [
+    {
+     "id": "62864",
+     "sector": "SB",
+     "place": "Innsbruck",
+     "nation": "AUT",
+     "start": "2026-11-26",
+     "end": "2026-11-28",
+     "discs": [
+      "BA"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [
+      "25533",
+      "25532"
+     ],
+     "checked": null
+    },
+    {
+     "id": "62865",
+     "sector": "SB",
+     "place": "Beijing",
+     "nation": "CHN",
+     "start": "2026-12-03",
+     "end": "2026-12-05",
+     "discs": [
+      "BA"
+     ],
+     "live": true,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62866",
+     "sector": "SB",
+     "place": "Secret Garden",
+     "nation": "CHN",
+     "start": "2026-12-09",
+     "end": "2026-12-11",
+     "discs": [
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62867",
+     "sector": "SB",
+     "place": "Breckenridge",
+     "nation": "USA",
+     "start": "2026-12-10",
+     "end": "2026-12-13",
+     "discs": [
+      "SS"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62868",
+     "sector": "SB",
+     "place": "Copper",
+     "nation": "USA",
+     "start": "2026-12-17",
+     "end": "2026-12-19",
+     "discs": [
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62869",
+     "sector": "SB",
+     "place": "Kreischberg",
+     "nation": "AUT",
+     "start": "2027-01-07",
+     "end": "2027-01-09",
+     "discs": [
+      "BA"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62870",
+     "sector": "SB",
+     "place": "Laax",
+     "nation": "SUI",
+     "start": "2027-01-13",
+     "end": "2027-01-16",
+     "discs": [
+      "SS",
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62871",
+     "sector": "SB",
+     "place": "Tignes",
+     "nation": "FRA",
+     "start": "2027-01-20",
+     "end": "2027-01-21",
+     "discs": [
+      "BA"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62872",
+     "sector": "SB",
+     "place": "Calgary",
+     "nation": "CAN",
+     "start": "2027-02-17",
+     "end": "2027-02-18",
+     "discs": [
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62873",
+     "sector": "SB",
+     "place": "Aspen",
+     "nation": "USA",
+     "start": "2027-02-25",
+     "end": "2027-02-28",
+     "discs": [
+      "SS",
+      "HP"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    },
+    {
+     "id": "62874",
+     "sector": "SB",
+     "place": "Silvaplana",
+     "nation": "SUI",
+     "start": "2027-04-01",
+     "end": "2027-04-04",
+     "discs": [
+      "HP",
+      "SS"
+     ],
+     "live": false,
+     "cancelled": false,
+     "races": [],
+     "checked": null
+    }
+   ]
+  }
+ },
+ "races": {
+  "19548": {
+   "id": "19548",
+   "sector": "FS",
+   "eventId": "62853",
+   "disc": "BA",
+   "gender": "W",
+   "date": "2026-11-27",
+   "place": "Innsbruck",
+   "nation": "AUT",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "GREMAUD Mathilde",
+     "nation": "SUI",
+     "score": 177.75,
+     "cup": 100
+    },
+    {
+     "rank": 2,
+     "name": "OLDHAM Megan",
+     "nation": "CAN",
+     "score": 175.25,
+     "cup": 80
+    },
+    {
+     "rank": 3,
+     "name": "WOLF Lara",
+     "nation": "AUT",
+     "score": 169.75,
+     "cup": 60
+    },
+    {
+     "rank": 4,
+     "name": "LIU Mengting",
+     "nation": "CHN",
+     "score": 167,
+     "cup": 50
+    },
+    {
+     "rank": 5,
+     "name": "HAN Linshan",
+     "nation": "CHN",
+     "score": 157.75,
+     "cup": 45
+    },
+    {
+     "rank": 6,
+     "name": "ANDRASKA Anouk",
+     "nation": "SUI",
+     "score": 156.75,
+     "cup": 40
+    },
+    {
+     "rank": 7,
+     "name": "TANNO Giulia",
+     "nation": "SUI",
+     "score": 154,
+     "cup": 36
+    },
+    {
+     "rank": 8,
+     "name": "GASKELL Elena",
+     "nation": "CAN",
+     "score": 115.5,
+     "cup": 32
+    },
+    {
+     "rank": 9,
+     "name": "ZHANG Jiaying",
+     "nation": "CHN",
+     "score": 108.75,
+     "cup": 29
+    },
+    {
+     "rank": 10,
+     "name": "GASSLITTER Maria",
+     "nation": "ITA",
+     "score": 85,
+     "cup": 26
+    },
+    {
+     "rank": 11,
+     "name": "MUIR Kirsty",
+     "nation": "GBR",
+     "score": 134.25,
+     "cup": 24
+    },
+    {
+     "rank": 12,
+     "name": "ORLOVA Ksenia",
+     "nation": "AIN",
+     "score": 126.75,
+     "cup": 22
+    },
+    {
+     "rank": 13,
+     "name": "HENDERSON Grace",
+     "nation": "USA",
+     "score": 121.25,
+     "cup": 20
+    },
+    {
+     "rank": 14,
+     "name": "TROTTER Sylvia",
+     "nation": "NZL",
+     "score": 119.5,
+     "cup": 18
+    },
+    {
+     "rank": 15,
+     "name": "DISBROWE Madeleine",
+     "nation": "NZL",
+     "score": 116.75,
+     "cup": 16
+    },
+    {
+     "rank": 16,
+     "name": "YANG Ruyi",
+     "nation": "CHN",
+     "score": 96.75,
+     "cup": 15
+    },
+    {
+     "rank": 17,
+     "name": "ANDREWS Ruby Star",
+     "nation": "NZL",
+     "score": 54.5,
+     "cup": 14
+    },
+    {
+     "rank": 18,
+     "name": "CLAYTON Ash",
+     "nation": "GBR",
+     "score": 52.75,
+     "cup": 13
+    }
+   ],
+   "final": true
+  },
+  "19701": {
+   "id": "19701",
+   "sector": "FS",
+   "eventId": "62853",
+   "disc": "BA",
+   "gender": "M",
+   "date": "2026-11-27",
+   "place": "Innsbruck",
+   "nation": "AUT",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "LAPLANTE Cody",
+     "nation": "USA",
+     "score": 185,
+     "cup": 100
+    },
+    {
+     "rank": 2,
+     "name": "TABANELLI Miro",
+     "nation": "ITA",
+     "score": 181.25,
+     "cup": 80
+    },
+    {
+     "rank": 3,
+     "name": "TJADER Jesper",
+     "nation": "SWE",
+     "score": 168.25,
+     "cup": 60
+    },
+    {
+     "rank": 4,
+     "name": "PEILLEX Sven",
+     "nation": "FRA",
+     "score": 159,
+     "cup": 50
+    },
+    {
+     "rank": 5,
+     "name": "SIVIGNON Timothe",
+     "nation": "FRA",
+     "score": 157.75,
+     "cup": 45
+    },
+    {
+     "rank": 6,
+     "name": "FORER Julius",
+     "nation": "AUT",
+     "score": 156.25,
+     "cup": 40
+    },
+    {
+     "rank": 7,
+     "name": "WAHLSTROEM Frank",
+     "nation": "NOR",
+     "score": 141.25,
+     "cup": 36
+    },
+    {
+     "rank": 8,
+     "name": "GOMIS Kaditane",
+     "nation": "FRA",
+     "score": 133.25,
+     "cup": 32
+    },
+    {
+     "rank": 9,
+     "name": "HENDERSON Alexander",
+     "nation": "CAN",
+     "score": 116.25,
+     "cup": 29
+    },
+    {
+     "rank": 10,
+     "name": "KOIVISTO Kuura",
+     "nation": "FIN",
+     "score": 60,
+     "cup": 26
+    },
+    {
+     "rank": 11,
+     "name": "SVANCER Matej",
+     "nation": "AUT",
+     "score": 59,
+     "cup": 24
+    },
+    {
+     "rank": 12,
+     "name": "FROSTAD Tormod",
+     "nation": "NOR",
+     "score": 58.25,
+     "cup": 22
+    },
+    {
+     "rank": 13,
+     "name": "SUPPLE Keagan",
+     "nation": "USA",
+     "score": 35.5,
+     "cup": 20
+    },
+    {
+     "rank": 14,
+     "name": "RALPH Konnor",
+     "nation": "USA",
+     "score": 12.75,
+     "cup": 18
+    },
+    {
+     "rank": 15,
+     "name": "NORDQVIST Martin",
+     "nation": "SWE",
+     "score": 154,
+     "cup": 16
+    },
+    {
+     "rank": 16,
+     "name": "RHYNER Fadri",
+     "nation": "SUI",
+     "score": 153.5,
+     "cup": 15
+    },
+    {
+     "rank": 17,
+     "name": "MAKSYAGIN Viktor Alexander",
+     "nation": "SUI",
+     "score": 148.5,
+     "cup": 14
+    },
+    {
+     "rank": 18,
+     "name": "HARROLD Luke",
+     "nation": "NZL",
+     "score": 146.25,
+     "cup": 13
+    },
+    {
+     "rank": 19,
+     "name": "SAMNOEY Ulrik Max Harstad",
+     "nation": "NOR",
+     "score": 145.25,
+     "cup": 12
+    },
+    {
+     "rank": 20,
+     "name": "RUUD Birk",
+     "nation": "NOR",
+     "score": 145,
+     "cup": 11
+    },
+    {
+     "rank": 21,
+     "name": "SCHJERVE Sebastian",
+     "nation": "NOR",
+     "score": 143.5,
+     "cup": 10
+    },
+    {
+     "rank": 22,
+     "name": "SILVANDER Severi",
+     "nation": "FIN",
+     "score": 141.75,
+     "cup": 9
+    },
+    {
+     "rank": 23,
+     "name": "SCHALLERT Noah",
+     "nation": "AUT",
+     "score": 138,
+     "cup": 8
+    },
+    {
+     "rank": 24,
+     "name": "VEILE Vincent",
+     "nation": "GER",
+     "score": 135.75,
+     "cup": 7
+    },
+    {
+     "rank": 25,
+     "name": "GAGNE Jeremy",
+     "nation": "CAN",
+     "score": 130.5,
+     "cup": 6
+    },
+    {
+     "rank": 26,
+     "name": "BALL Lucas",
+     "nation": "NZL",
+     "score": 128.5,
+     "cup": 5
+    },
+    {
+     "rank": 27,
+     "name": "VAUDAUX Adrien",
+     "nation": "SUI",
+     "score": 127.25,
+     "cup": 4
+    },
+    {
+     "rank": 28,
+     "name": "KOVALENKO Orest",
+     "nation": "UKR",
+     "score": 124,
+     "cup": 3
+    },
+    {
+     "rank": 29,
+     "name": "RESCH Luis",
+     "nation": "AUT",
+     "score": 122.75,
+     "cup": 2
+    },
+    {
+     "rank": 30,
+     "name": "BONDARENKO Lennart",
+     "nation": "GER",
+     "score": 120.75,
+     "cup": 1
+    }
+   ],
+   "final": true
+  },
+  "25532": {
+   "id": "25532",
+   "sector": "SB",
+   "eventId": "62864",
+   "disc": "BA",
+   "gender": "W",
+   "date": "2026-11-28",
+   "place": "Innsbruck",
+   "nation": "AUT",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "MURASE Kokomo",
+     "nation": "JPN",
+     "score": 178,
+     "cup": 100
+    },
+    {
+     "rank": 2,
+     "name": "REMANS Sky",
+     "nation": "BEL",
+     "score": 169.5,
+     "cup": 80
+    },
+    {
+     "rank": 3,
+     "name": "NORMAN Hahna",
+     "nation": "USA",
+     "score": 153,
+     "cup": 60
+    },
+    {
+     "rank": 4,
+     "name": "HICKMAN Ally",
+     "nation": "AUS",
+     "score": 145.75,
+     "cup": 50
+    },
+    {
+     "rank": 5,
+     "name": "PEPERKAMP Melissa",
+     "nation": "NED",
+     "score": 138,
+     "cup": 45
+    },
+    {
+     "rank": 6,
+     "name": "BLOUIN Laurie",
+     "nation": "CAN",
+     "score": 90.5,
+     "cup": 40
+    },
+    {
+     "rank": 7,
+     "name": "GASSER Anna",
+     "nation": "AUT",
+     "score": 83.25,
+     "cup": 36
+    },
+    {
+     "rank": 8,
+     "name": "PERACH Yugala",
+     "nation": "GER",
+     "score": 80.25,
+     "cup": 32
+    },
+    {
+     "rank": 9,
+     "name": "KARRER Hanna",
+     "nation": "AUT",
+     "score": 5.5,
+     "cup": 29
+    },
+    {
+     "rank": 10,
+     "name": "MORGAN Annika",
+     "nation": "GER",
+     "score": 3.5,
+     "cup": 26
+    },
+    {
+     "rank": 11,
+     "name": "PIANTANIDA CHIESA Fanny",
+     "nation": "ITA",
+     "score": 133.75,
+     "cup": 24
+    },
+    {
+     "rank": 12,
+     "name": "TAKA Eveliina",
+     "nation": "FIN",
+     "score": 115.25,
+     "cup": 22
+    },
+    {
+     "rank": 13,
+     "name": "LAKATHA Selin",
+     "nation": "AUT",
+     "score": 113,
+     "cup": 20
+    },
+    {
+     "rank": 14,
+     "name": "CORNELL PATO Nora",
+     "nation": "ESP",
+     "score": 112,
+     "cup": 18
+    },
+    {
+     "rank": 15,
+     "name": "KUHLMANN Marie",
+     "nation": "GER",
+     "score": 109.5,
+     "cup": 16
+    },
+    {
+     "rank": 16,
+     "name": "VERGANI Alessia",
+     "nation": "ITA",
+     "score": 104.25,
+     "cup": 15
+    },
+    {
+     "rank": 17,
+     "name": "HLYNSDOTTIR Anna Kamilla",
+     "nation": "ISL",
+     "score": 94.25,
+     "cup": 14
+    },
+    {
+     "rank": 18,
+     "name": "SUZUKI Momo",
+     "nation": "JPN",
+     "score": 90.25,
+     "cup": 13
+    },
+    {
+     "rank": 19,
+     "name": "STALKER Meila",
+     "nation": "AUS",
+     "score": 89.25,
+     "cup": 12
+    },
+    {
+     "rank": 20,
+     "name": "WALZ Janina",
+     "nation": "GER",
+     "score": 76.25,
+     "cup": 11
+    },
+    {
+     "rank": 21,
+     "name": "JIN Rongxi",
+     "nation": "CHN",
+     "score": 74.25,
+     "cup": 10
+    },
+    {
+     "rank": 22,
+     "name": "DHAWORNVEJ Lily",
+     "nation": "USA",
+     "score": 73.75,
+     "cup": 9
+    },
+    {
+     "rank": 23,
+     "name": "POLUZZI Marilu",
+     "nation": "ITA",
+     "score": 55.25,
+     "cup": 8
+    },
+    {
+     "rank": 24,
+     "name": "ROMANOVA Varvara",
+     "nation": "AIN",
+     "score": 54,
+     "cup": 7
+    },
+    {
+     "rank": 25,
+     "name": "PERLMUTTER Jessica",
+     "nation": "USA",
+     "score": 49.75,
+     "cup": 6
+    },
+    {
+     "rank": 26,
+     "name": "ISHII Himari",
+     "nation": "JPN",
+     "score": 27,
+     "cup": 5
+    },
+    {
+     "rank": 27,
+     "name": "BURRI Ariane",
+     "nation": "SUI",
+     "score": 23,
+     "cup": 4
+    },
+    {
+     "rank": 28,
+     "name": "ANGA Laura",
+     "nation": "EST",
+     "score": 5.75,
+     "cup": 3
+    },
+    {
+     "rank": 29,
+     "name": "ZHANG Xiaonan",
+     "nation": "CHN",
+     "score": 5.25,
+     "cup": 2
+    },
+    {
+     "rank": 30,
+     "name": "FLYNN Rebecca",
+     "nation": "USA",
+     "score": 1,
+     "cup": 1
+    }
+   ],
+   "final": true
+  },
+  "25533": {
+   "id": "25533",
+   "sector": "SB",
+   "eventId": "62864",
+   "disc": "BA",
+   "gender": "M",
+   "date": "2026-11-28",
+   "place": "Innsbruck",
+   "nation": "AUT",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "BOUCHARD Eli",
+     "nation": "CAN",
+     "score": 185.75,
+     "cup": 100
+    },
+    {
+     "rank": 2,
+     "name": "MILLINGER Damian",
+     "nation": "GER",
+     "score": 177.75,
+     "cup": 80
+    },
+    {
+     "rank": 3,
+     "name": "OGIWARA Hiroto",
+     "nation": "JPN",
+     "score": 172.75,
+     "cup": 60
+    },
+    {
+     "rank": 4,
+     "name": "KIRKHUS Oyvind",
+     "nation": "NOR",
+     "score": 169.5,
+     "cup": 50
+    },
+    {
+     "rank": 5,
+     "name": "WATANABE Hiromu",
+     "nation": "JPN",
+     "score": 163.25,
+     "cup": 45
+    },
+    {
+     "rank": 6,
+     "name": "GUSELI Valentino",
+     "nation": "AUS",
+     "score": 161.75,
+     "cup": 40
+    },
+    {
+     "rank": 7,
+     "name": "FRAMARIN Leo",
+     "nation": "ITA",
+     "score": 141.25,
+     "cup": 36
+    },
+    {
+     "rank": 8,
+     "name": "MIYAMURA Yuto",
+     "nation": "JPN",
+     "score": 89,
+     "cup": 32
+    },
+    {
+     "rank": 9,
+     "name": "LUCHKIN Dmytro",
+     "nation": "UKR",
+     "score": 88.75,
+     "cup": 29
+    },
+    {
+     "rank": 10,
+     "name": "SCHWEIZER Mika",
+     "nation": "GER",
+     "score": 79.25,
+     "cup": 26
+    },
+    {
+     "rank": 11,
+     "name": "DEPRIEST Brooklyn",
+     "nation": "USA",
+     "score": 75.75,
+     "cup": 24
+    },
+    {
+     "rank": 12,
+     "name": "KITAYAMA Hakuto",
+     "nation": "JPN",
+     "score": 70.25,
+     "cup": 22
+    },
+    {
+     "rank": 13,
+     "name": "JOBIN Francis",
+     "nation": "CAN",
+     "score": 30.75,
+     "cup": 20
+    },
+    {
+     "rank": 14,
+     "name": "LIU Haoyu",
+     "nation": "CHN",
+     "score": 25.75,
+     "cup": 18
+    },
+    {
+     "rank": 15,
+     "name": "VOCKENSPERGER Leon",
+     "nation": "GER",
+     "score": 148.75,
+     "cup": 16
+    },
+    {
+     "rank": 16,
+     "name": "POSIO Pyry",
+     "nation": "FIN",
+     "score": 145.5,
+     "cup": 15
+    },
+    {
+     "rank": 17,
+     "name": "JURMU Erik",
+     "nation": "FIN",
+     "score": 143,
+     "cup": 14
+    },
+    {
+     "rank": 18,
+     "name": "MATTEOLI Ian",
+     "nation": "ITA",
+     "score": 142,
+     "cup": 13
+    },
+    {
+     "rank": 19,
+     "name": "LOPEZ SOUSA Unai",
+     "nation": "ESP",
+     "score": 141.25,
+     "cup": 12
+    },
+    {
+     "rank": 20,
+     "name": "RICE Brian",
+     "nation": "USA",
+     "score": 127,
+     "cup": 11
+    },
+    {
+     "rank": 21,
+     "name": "BULLOCK-WOMBLE Fynn",
+     "nation": "USA",
+     "score": 123.75,
+     "cup": 10
+    },
+    {
+     "rank": 22,
+     "name": "GUETL Leon",
+     "nation": "GER",
+     "score": 121,
+     "cup": 9
+    },
+    {
+     "rank": 23,
+     "name": "ROBERTSON-HAHN Joshua",
+     "nation": "AUS",
+     "score": 120,
+     "cup": 8
+    },
+    {
+     "rank": 24,
+     "name": "SMITH Ethan",
+     "nation": "GBR",
+     "score": 118,
+     "cup": 7
+    },
+    {
+     "rank": 25,
+     "name": "GRASSIS Marcello",
+     "nation": "ITA",
+     "score": 114,
+     "cup": 6
+    },
+    {
+     "rank": 26,
+     "name": "DHAWORNVEJ Caleb",
+     "nation": "USA",
+     "score": 112.75,
+     "cup": 5
+    },
+    {
+     "rank": 27,
+     "name": "YANEZ Alvaro",
+     "nation": "CHI",
+     "score": 110.5,
+     "cup": 4
+    },
+    {
+     "rank": 28,
+     "name": "GE Chunyu",
+     "nation": "CHN",
+     "score": 96.75,
+     "cup": 3
+    },
+    {
+     "rank": 29,
+     "name": "KOMIYAMA Tora",
+     "nation": "USA",
+     "score": 91,
+     "cup": 2
+    },
+    {
+     "rank": 30,
+     "name": "FARRELL Lyon",
+     "nation": "NZL",
+     "score": 88,
+     "cup": 1
+    }
+   ],
+   "final": true
+  }
+ }
+}

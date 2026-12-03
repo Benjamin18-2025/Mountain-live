@@ -1,0 +1,18 @@
+name = "freestyle-live"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Mise à jour automatique toutes les 5 minutes
+[triggers]
+crons = ["*/5 * * * *"]
+
+# OPTIONNEL — mémoire permanente (recommandé, voir README) :
+# 1. Cloudflare → Stockage et bases de données → KV → Créer « freestyle-live »
+# 2. Copie son identifiant et enlève les # des 3 lignes ci-dessous
+# [[kv_namespaces]]
+# binding = "STORE"
+# id = "COLLE_ICI_L_IDENTIFIANT"
