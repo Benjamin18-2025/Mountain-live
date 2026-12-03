@@ -13,6 +13,6 @@ crons = ["*/5 * * * *"]
 # OPTIONNEL — mémoire permanente (recommandé, voir README) :
 # 1. Cloudflare → Stockage et bases de données → KV → Créer « freestyle-live »
 # 2. Copie son identifiant et enlève les # des 3 lignes ci-dessous
-# [[kv_namespaces]]
-# binding = "STORE"
-# id = "COLLE_ICI_L_IDENTIFIANT"
+[[kv_namespaces]]
+binding = "STORE"
+id = "95f5169bd5d245fda86f6ea9e6209882"
